@@ -1,0 +1,8 @@
+/vendor/
+/node_modules/
+/cache/
+/logs/
+/dist/
+/build/
+/out-tsc/
+/.env
