@@ -1,0 +1,51 @@
+// Pagination Component
+.pagination__list {
+   display: flex;
+   list-style: none;
+   justify-content: flex-end;
+   padding: 0;
+   margin-top: 15px;
+   gap: 4px;
+}
+
+.pagination__item {
+   &.active .pagination__link {
+      background-color: #007bff;
+      color: white;
+      border-color: #007bff;
+   }
+
+   &.disabled .pagination__link {
+      color: #6c757d;
+      cursor: not-allowed;
+      background-color: #f8f9fa;
+      border-color: #dee2e6;
+
+      &:hover {
+         background-color: #f8f9fa;
+         color: #6c757d;
+      }
+   }
+}
+
+.pagination__link {
+   display: block;
+   padding: 8px 12px;
+   color: #007bff;
+   text-decoration: none;
+   background-color: white;
+   border: 1px solid #dee2e6;
+   border-radius: 4px;
+   transition: all 0.2s ease;
+
+   &:hover {
+      background-color: #e9ecef;
+      border-color: #dee2e6;
+   }
+}
+
+.pagination__ellipsis {
+   display: block;
+   padding: 8px 12px;
+   color: #6c757d;
+}

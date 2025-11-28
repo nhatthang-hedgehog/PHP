@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Color",
+    "display_type": "color"
+  },
+  {
+    "name": "Capacity",
+    "display_type": "text"
+  },
+  {
+    "name": "RAM",
+    "display_type": "text"
+  },
+  {
+    "name": "CPU",
+    "display_type": "text"
+  },
+  {
+    "name": "Screen Size",
+    "display_type": "text"
+  }
+]
